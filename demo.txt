@@ -1,0 +1,39 @@
+# EdgeCare-AI | AI & Cloud-Based IoT Predictive Maintenance – Project Demo
+
+Welcome to the demonstration of **EdgeCare-AI**, an AI-powered equipment health monitoring and predictive maintenance system designed to help monitor industrial equipment such as motors and pumps.
+
+Traditional equipment maintenance often depends on fixed schedules or manual inspections. EdgeCare-AI aims to make equipment monitoring smarter by using sensor data, machine learning, and equipment-specific verification to identify potential health issues and support timely maintenance decisions.
+
+### Key Features
+- **Equipment-Specific Monitoring:** Separate monitoring workflows for motors and pumps.
+- **Sensor Data Simulation:** Generates equipment sensor readings for monitoring and analysis.
+- **Equipment Verification:** Checks equipment identity and type to help prevent incorrect model selection.
+- **Machine Learning:** Uses equipment-specific models to analyse sensor readings and predict equipment health.
+- **Health Monitoring:** Helps identify abnormal operating conditions and potential equipment issues.
+- **Adaption AI Integration:** Supports the project's AI-assisted workflow.
+- **Dashboard:** Provides a user-friendly interface to interact with the equipment health monitoring system.
+
+### Project Objective
+The main objective of EdgeCare-AI is to explore how AI and IoT technologies can support predictive maintenance, reduce unexpected equipment downtime, and improve equipment reliability.
+
+### Technologies
+- Python
+- Machine Learning
+- AI and IoT concepts
+- Sensor Data Simulation
+- Adaption AI
+- Dashboard and Data Visualisation
+
+### Project Information
+**Project Name:** EdgeCare-AI – Equipment Health: AI & Cloud-Based IoT Predictive Maintenance  
+**Project Category:** Artificial Intelligence / Machine Learning / IoT  
+**Project Type:** Academic Team Project  
+**Team:** Tech Titans
+""demo video""  : https://youtu.be/UjNVsXDTdFk
+
+
+This video presents our project demonstration and the implementation of our equipment health monitoring prototype.
+
+Thank you for watching!
+
+#EdgeCareAI #PredictiveMaintenance #ArtificialIntelligence #MachineLearning #IoT #EquipmentMonitoring #AdaptionAI #CloudComputing #TechTitans #ProjectDemo

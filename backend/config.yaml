@@ -1,0 +1,69 @@
+
+# Equipment Health - Application Configuration
+
+application:
+  name: "Equipment Health"
+  full_name: "AI & Cloud-Based IoT Predictive Maintenance"
+  version: "1.0.0"
+  environment: "production"
+  timezone: "Asia/Kolkata"
+
+dashboard:
+  page_title: "Equipment Health Monitoring"
+  page_icon: "⚙️"
+  layout: "wide"
+  refresh_interval: 5
+
+monitoring:
+  simulation_enabled: true
+  default_equipment_count: 5
+  history_limit: 1000
+  sensor_interval_seconds: 5
+
+sensors:
+  temperature:
+    enabled: true
+    unit: "°C"
+
+  vibration:
+    enabled: true
+    unit: "mm/s"
+
+  rpm:
+    enabled: true
+    unit: "RPM"
+
+  pressure:
+    enabled: true
+    unit: "bar"
+
+  humidity:
+    enabled: true
+    unit: "%"
+
+machine_learning:
+  enabled: true
+  algorithm: "RandomForestClassifier"
+  test_size: 0.2
+  random_state: 42
+  model_directory: "models"
+  model_filename: "equipment_failure_model.pkl"
+
+database:
+  type: "sqlite"
+  path: "equipment_health.db"
+
+alerts:
+  enabled: true
+  warning_notifications: true
+  critical_notifications: true
+
+reports:
+  enabled: true
+  format: "csv"
+  output_directory: "reports"
+
+logging:
+  enabled: true
+  level: "INFO"
+  filename: "equipment_health.log"
